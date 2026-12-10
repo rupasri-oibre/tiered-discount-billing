@@ -1,0 +1,6 @@
+product_id,product_name,unit_price,stock_quantity
+101,Mouse,400,10
+102,Keyboard,800,5
+103,Laptop,50000,3
+104,Monitor,1500,8
+105,Headphones,250,20
